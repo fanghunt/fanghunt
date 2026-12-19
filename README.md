@@ -2,7 +2,7 @@
 
 [rentry](https://rentry.co/meltylove)   [strawpage](https://marshm.straw.page/)   [prnscc](https://pronouns.cc/@vogel)   [atabook](https://candied.atabook.org/)
 
+<img width="459" height="422" alt="Screenshot_253" src="https://github.com/user-attachments/assets/f622c136-294d-4c6b-827b-cc65d211023f" />
 
-<img width="445" height="87" alt="imageedit_1_7811556457" src="https://github.com/user-attachments/assets/437b572a-ea66-4450-b00a-75a90450431b" />
 
 
